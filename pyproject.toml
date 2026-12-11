@@ -19,3 +19,6 @@ verimed = "verimed.__main__:main"
 
 [tool.setuptools]
 packages = ["verimed"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
