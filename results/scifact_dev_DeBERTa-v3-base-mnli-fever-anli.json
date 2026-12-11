@@ -1,0 +1,88 @@
+{
+  "model": "MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli",
+  "n_train_pairs": 919,
+  "n_dev_pairs": 340,
+  "dev_label_counts": {
+    "SUPPORTED": 138,
+    "CONTRADICTED": 71,
+    "NOT_ENOUGH_INFO": 131
+  },
+  "systems": {
+    "majority_class": {
+      "accuracy": 0.40588235294117647,
+      "SUPPORTED": {
+        "precision": 0.40588235294117647,
+        "recall": 1.0,
+        "f1": 0.5774058577405858,
+        "n_gold": 138
+      },
+      "CONTRADICTED": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "n_gold": 71
+      },
+      "NOT_ENOUGH_INFO": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "n_gold": 131
+      },
+      "macro_f1": 0.19246861924686195
+    },
+    "whole_abstract_nli": {
+      "accuracy": 0.6647058823529411,
+      "SUPPORTED": {
+        "precision": 0.7154471544715447,
+        "recall": 0.6376811594202898,
+        "f1": 0.6743295019157087,
+        "n_gold": 138
+      },
+      "CONTRADICTED": {
+        "precision": 0.5714285714285714,
+        "recall": 0.6197183098591549,
+        "f1": 0.5945945945945946,
+        "n_gold": 71
+      },
+      "NOT_ENOUGH_INFO": {
+        "precision": 0.6714285714285714,
+        "recall": 0.7175572519083969,
+        "f1": 0.6937269372693727,
+        "n_gold": 131
+      },
+      "macro_f1": 0.6542170112598921,
+      "thresholds": {
+        "support": 0.35,
+        "contradict": 0.15
+      }
+    },
+    "verimed_verifier": {
+      "accuracy": 0.6911764705882353,
+      "SUPPORTED": {
+        "precision": 0.84375,
+        "recall": 0.5869565217391305,
+        "f1": 0.6923076923076924,
+        "n_gold": 138
+      },
+      "CONTRADICTED": {
+        "precision": 0.574468085106383,
+        "recall": 0.7605633802816901,
+        "f1": 0.6545454545454545,
+        "n_gold": 71
+      },
+      "NOT_ENOUGH_INFO": {
+        "precision": 0.6666666666666666,
+        "recall": 0.7633587786259542,
+        "f1": 0.7117437722419929,
+        "n_gold": 131
+      },
+      "macro_f1": 0.6861989730317134,
+      "thresholds": {
+        "support": 0.45,
+        "contradict": 0.95
+      },
+      "rationale_hit_rate": 0.7901234567901234,
+      "rationale_n": 81
+    }
+  }
+}

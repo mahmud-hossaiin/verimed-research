@@ -1,0 +1,21 @@
+[project]
+name = "verimed-research"
+version = "0.1.0"
+description = "A multi-agent deep research agent for biomedical literature that verifies every claim against its cited source."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Mahmud Hossain" }]
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2", "transformers>=4.44", "requests>=2.31"]
+
+[project.optional-dependencies]
+anthropic = ["anthropic"]
+openai = ["openai"]
+gemini = ["google-genai"]
+dev = ["pytest"]
+
+[project.scripts]
+verimed = "verimed.__main__:main"
+
+[tool.setuptools]
+packages = ["verimed"]

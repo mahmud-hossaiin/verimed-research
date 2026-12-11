@@ -1,0 +1,7 @@
+torch>=2.2
+transformers>=4.44
+requests>=2.31
+# Optional, only for the provider you use:
+# anthropic>=0.40
+# openai>=1.40
+# google-genai>=1.0
